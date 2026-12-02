@@ -61,6 +61,7 @@ print("Motto:   \"" + motto + "\"")
 print(border)
 print("Secret Code: " + secretCode + "\nCode for " + initials[0] + " is " + str(firstCode) + "next letter is " + nextLetter)
 print("Saved to C:\\Badges\\" + username + ".txt")
+print("The star symbol has Unicode code " + str(ord("★")))
 print("Name length: " + str(len(fullName)) + " characters (the space counts)")
 
 
