@@ -11,3 +11,7 @@
 #   5. Turn pseudocode into Python
 #   6.  Add input and output
 #   7. Put it together and test with the hand example
+#   
+#   Test Case 1:
+#   Test Case 2:
+#   Test Case 3:
